@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+models/*.pkl
+data/processed/feature_engineered_inventory.csv
