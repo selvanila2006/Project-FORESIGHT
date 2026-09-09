@@ -137,9 +137,3 @@ streamlit run app.py
 The Random Forest model successfully predicts product demand and provides inventory recommendations for better stock planning.
 
 ---
-
-## 👩‍💻 Developed By
-
-Internship Project
-
-Project FORESIGHT
